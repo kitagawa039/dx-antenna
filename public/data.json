@@ -1,28 +1,68 @@
 {
-  "updatedAt": "2026-12-07T11:59:44+09:00",
+  "updatedAt": "2026-12-08T16:25:09+09:00",
   "sourceCount": 10,
   "items": [
     {
-      "id": "35c42ef2ffd3",
-      "type": "news",
-      "title": "DAIJOBU株式会社、生成AI・AIエージェント全般に対応した「AIガバナンス・セキュリティ構築支援サービス」を提供開始 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TX0RRT1dQcklnTXZXLWRJb0pVVWZOTlZFRzFCOThpazMyc29yd1RPaVdibkp4dzBGM2Vic2N1Qm9xZURyWHhlVW5FTlJfNmxSdm5hYzJmanNlZXdDLVVxV3o5bDRrZw?oc=5",
+      "id": "348809473138",
+      "type": "event",
+      "title": "＜最終開催！＞生成AIを「使う」から、「活かす！」へ ～事例から学ぶ！生成AI活用の次の一歩！～ - HRプロ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pQWhCcmVYclNFTjJBY0VseGtEWFJESkR4ODVXOHBaTkNwU1BnU0REczhTRUo5dUpYWVRMSE5VNTJqYkZFamtPclBRQjE5R1EzWS1KeEtvM3V6enlhZmhUZXJiVkMxTzZYSGNSSw?oc=5",
       "source": "Google News",
-      "publishedAt": "2026-12-07T11:30:16+09:00",
+      "publishedAt": "2026-12-08T15:57:18+09:00",
       "isNew": true,
       "tags": [
-        "生成AI",
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "58cdceb60aad",
+      "type": "news",
+      "title": "ニーズウェル、長崎から全国へ DX・AI・セキュリティソリューションを展開 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85U0dMeTRWbDN1NEpZenhTWkR2WnRFUzNMYzVHQWFyZGVTM0ZfU1RJQ3hZR3NJQTJBSElSeXk0cjNmWFNQaHpuU1hkdFF0ZTJBNWNTU0Zlc1BoWU5QektSZ2xSa0lYalZRVHg4YkwyS2FHRkRZcVVWLUNFZw?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T15:45:18+09:00",
+      "isNew": true,
+      "tags": [
+        "AI",
+        "DX"
+      ],
+      "place": null
+    },
+    {
+      "id": "38e25f658f93",
+      "type": "news",
+      "title": "Snowflake、AIエージェントの業務活用に必要な最新製品や機能を展開",
+      "url": "https://japan.zdnet.com/article/35256011/",
+      "source": "ZDNet Japan",
+      "publishedAt": "2026-12-08T15:36:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI",
         "エージェント"
       ],
       "place": null
     },
     {
-      "id": "0535c528aa9f",
+      "id": "30a318e6b63b",
       "type": "news",
-      "title": "YouTube、AIだけで作った楽曲を音楽サブスクの収益分配から除外へ",
-      "url": "https://ascii.jp/elem/000/004/458/4458391/?rss",
-      "source": "ASCII.jp",
-      "publishedAt": "2026-12-07T11:15:00+09:00",
+      "title": "【公開調査4件を業種別に統合分析】生成AIの活用推進は情報通信64.4%、建設25.7%。金融は4調査とも2位以内｜ネクストスケール調べ - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mbHhhSmdadkx0OU1vXzNVU1NpU241Um90M2xobnU5U29RNTNrc0FKUk42eFRnQ2VIZjdOaDVtQXp1TWxaLWtMVk5rRXZXQk4tNlE?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T15:11:00+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "ea46ab0bc989",
+      "type": "news",
+      "title": "【AIを日常的に活用する企業で働く1,006人に調査】コストの事前予測は8割弱が「難しい」と回答負担1位は「AIツールの導入・初期設定にかかる費用」 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpcTZkUDJ2YjY2VTNZOFlHT1ZMT1lTeTVtWjEzWlZOMlg3UmdBR3hhUjJtbWVJMVFOaTBPSEMyTDZTN2ZMaVJGUlRCNnRDdktyWkdMckgzQVluOGdIVnBpbHc1UHhJSVQ2Z0E2dEl3?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T15:04:04+09:00",
       "isNew": true,
       "tags": [
         "AI"
@@ -30,12 +70,65 @@
       "place": null
     },
     {
-      "id": "989522cca212",
+      "id": "aed8d4bc5100",
       "type": "news",
-      "title": "AIが暗号技術の弱点を発見　OpenAIとAnthropicが共同声明",
-      "url": "https://ascii.jp/elem/000/004/458/4458352/?rss",
+      "title": "歌詞は人間、作曲はAI。それでもYouTubeでは「すべて生成AI」になるのか",
+      "url": "https://ascii.jp/elem/000/004/458/4458945/?rss",
       "source": "ASCII.jp",
-      "publishedAt": "2026-12-07T10:50:00+09:00",
+      "publishedAt": "2026-12-08T15:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "462588620bc3",
+      "type": "news",
+      "title": "AIコーディングエージェントを並列で動かしたら、自分の役割がPMになってきた",
+      "url": "https://ascii.jp/elem/000/004/458/4458349/?rss",
+      "source": "ASCII.jp",
+      "publishedAt": "2026-12-08T15:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI",
+        "エージェント"
+      ],
+      "place": null
+    },
+    {
+      "id": "38afcd1c2629",
+      "type": "news",
+      "title": "生成AI利用者の59.2%が個人・無料ツールで機密情報を扱う業務を経験、調査で判明 - マイナビニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FNG1qaENTTC1kS242alhzMzFGN1kwMC1zN0ZrdG1NRGJ6YVl6QXNTaWl2c0treEhjMUpBYWZVdlg3MEh2MHRDdWxfYWtmRDAweVkyTllya2JfOXZNaUlsX0VvaEdacnFE?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T15:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "16e63a982927",
+      "type": "news",
+      "title": "観音寺信用金庫、オンプレミス型生成AI「Local-Chat AI」を導入 - 2027年1月から運用 - マイナビニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ud1FlUU1XQzhiQ2xRdXJkWjZGblh6ZWpoZmxQZy1XMVE0OEhzSzZhdmdpUi1qWllESGJSQTJfdmtxYWFNUTRkb0lVdmFqdkJYSXNEZHZUaTB5WUxNc2x0YUJBWG1uNzZn?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T15:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "ef6ee97bd428",
+      "type": "news",
+      "title": "MegazoneCloud、米Articulateの意思決定AI「Bivia」を韓国で独占総販売店に - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QVHA5RkZhbkdReDhLMjgwT19JQ18tTUZYQjdFbmFDNDB2Nk1TQkZzQ0dmNzVNTW5fTE9WM29ENTBKUm16VlRCTVg4a1UwQlpqVkJGR0dNM2l0SEJObUlZc0Zjam11Zy1oYkxvbnM4b3JXZm9q?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T14:35:00+09:00",
       "isNew": true,
       "tags": [
         "AI"
@@ -43,26 +136,211 @@
       "place": null
     },
     {
-      "id": "2f5c155cd649",
+      "id": "d48a2173468d",
+      "type": "news",
+      "title": "生成AI上のブランド評価を可視化し、改善策まで提示する「awoo GEO Suite」、ASPIC - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FS0l5UHF4SllETnZFNUVvSW1KQU9ZSVBvRzlLVWhtRHZaci1PVmNkdEdqT3V4aDhyX3czR3NabVNscWVuUDVqTlhmS2x1RGZOLVZCV0dwNzhtV0pDZVBjWmFhZUsxOWRfcDJGakh4SDVEb0NuSUtkag?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T14:30:20+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "5add8549a208",
+      "type": "news",
+      "title": "ネットワンシステムズ、同志社大のDX推進（DDX）を支える全学ネットワークを構築 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84TUJIWWpTck9XWlZmRDVLNUhDbEVvalctODNaZnQ2Ym93NlpZc0c3YURfa2dycTFQNkNXZC1XMUl6MkxnMUpQNnFlbXVscVFrc05lMV92eURkdnlaNlRONUFraWRTUzdmZDFwag?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T14:26:59+09:00",
+      "isNew": true,
+      "tags": [
+        "DX"
+      ],
+      "place": null
+    },
+    {
+      "id": "352288f002fd",
+      "type": "news",
+      "title": "MetAI、企業専用の名刺管理AI「MetAI Meishi」導入受付開始 名刺を撮影するだけでAIが読み取り・分類・社内共有 - 株式会社インプレス",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Ub2ZqSUU5OUJxNkpEYXRMbEFfTlRhQzVtZHZIZ3UyV2V3UW1vcFpYX2pSNjNOZGVxRlNoY0hzUDVyeWZpR0dyZHdnMVNrZmVGZk4zTDFkVnl5WTUyYWJjZWdUcw?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T14:26:18+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "bb130e548c31",
+      "type": "news",
+      "title": "WEEL、画像生成AIを商用利用する条件と10ツールの検証結果をまとめた「商用利用可能な画像生成AIレポート2026」 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11MVBRc0lUc3ViOWRqZTdMQXdOZGRwWkRPRHg5cWNfMS1IY3FXQ19BNFBDQnE0eU1uMDFCNVNTSlJuTGdsV1lTR2IzZ18wcEFmaU11Rmlxa2NFanpEZWVFNGVITnlPdTh0VHdfMjZFTm90OWlFZ3BtaUhtOA?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T14:21:08+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "010aea697f13",
+      "type": "news",
+      "title": "【2年連続受賞】日本ナレッジスペース、「2026年度SMB Growth 企業賞 システム開発部門」を受賞！健康経営・食育・生成AI活用を軸とした持続的成長モデルが高く評価 - 時事ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jbDdtS3VGTmdfQkY5UnlyOENZR2tKVGJuZzRXVWRBQzhfeUg3RXZwSWxuMUVOaG1kemYxNmhmQVlMUWtHbTBqY2JPa3Y5cWd3VmNwZlF6SEhyRjFpWTc2NWxSZTloT1V2SEU0?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T14:16:00+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "4df2a72773ff",
+      "type": "news",
+      "title": "ラジコン草刈機で地域の草刈りを支える株式会社オーレック、一般社団法人自治体DX推進協議会（GDX）に入会。防災DX特集でインタビュー記事を公開 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LdUk2QkVtQ2ZVc0d2cjRNSHlxVm40UFVWQlhrNmItNFlYYXVKbS1TU08tZlBDRV9OTTZGdTh6TV8zcnN5UnZ4Q2VkaWNzdzZocHVlNnV3WTR6alF2c3RwdVRFNmdRYTN4bEE?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T14:00:01+09:00",
+      "isNew": true,
+      "tags": [
+        "DX"
+      ],
+      "place": null
+    },
+    {
+      "id": "463f6c7b1475",
+      "type": "news",
+      "title": "生成AI時代のPM不足を解消し事業領域を拡大。みらいワークス、クラスメソッドの組織体制構築事例を公開 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uVDNoYzMwa2E4blhFMUR5Z0gxd2pYVWtEWXFXRks1aEFha1drUmQ1eUl4ZXV4aklJalpMczROS2Nvcm45UlRsaVk5S2NMV2t1VHVzY2U3UDg5VUN5X2pqY0JrdTR5Nlp2YmhadVV1YUM2QQ?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T13:45:50+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "6fdeef9add9d",
+      "type": "news",
+      "title": "カラクリ、AIの「オンプレ回帰」に対応 企業向けプライベートAIの構築・運用サービスを開始 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FM2VxeGtaTHIybXZ0N3RIWVF4NFBsX3htYkx2U0otRGJTQWFuMC1iN0s3V0wwc0s1b01xa2RGX0tLX0tDWk03TEsyUW5DbWUyRGRzN1FHNGhWSzJsNzVDYUstMWNPQ2JGOUpxeWNwT1AtbV8tMmxRTXYtZw?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T13:21:30+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "53d59f24266b",
+      "type": "news",
+      "title": "マクニカ、「Mendix」を活用した川崎重工業の内製開発によるDX推進を支援（クラウド Watch） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBydHRqTDRVQ2lTeXR5aGl0aFFzSEZ5WFBtWm9NV2JWZVM0OGwyQjZSZ0Zhd2Q2a3l3RDB3QUhQcmVFUlFyQkQ0UDAtcUZwd25IUi1zbHZOWk5MSnVkVXBldmJnczY1MEZWeEhnZ3k0eV9oczk2N3A5V3NvMHpHTTA?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T13:14:00+09:00",
+      "isNew": true,
+      "tags": [
+        "DX"
+      ],
+      "place": null
+    },
+    {
+      "id": "4110bb688890",
+      "type": "news",
+      "title": "OpenAIら4社、異なるAIエージェントで相互運用可能なコンテキストを提唱",
+      "url": "https://japan.zdnet.com/article/35256001/",
+      "source": "ZDNet Japan",
+      "publishedAt": "2026-12-08T13:11:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI",
+        "エージェント"
+      ],
+      "place": null
+    },
+    {
+      "id": "48de5902be6c",
       "type": "event",
-      "title": "【1月26日(火)17:00～無料ウェビナー】なぜ大企業に選ばれないのか？AI時代のエンタープライズ営業を変える「紹介×ナラティブ」実践戦略を公開！！",
-      "url": "https://ascii.jp/elem/000/004/458/4458414/?rss",
-      "source": "ASCII.jp",
-      "publishedAt": "2026-12-07T10:10:00+09:00",
+      "title": "4つのステップで、AIに覚えられるリリースを書く。トドオナダが12月22日（火）に無料オンラインセミナーを開催 - 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4ybHRYMFpyQnNSdEF1SnBNSXQwSzlKOTdqZmtscG5JRjBDb0x6UkNYUG9RcHk1VVk4c1duTUp1UmM0X1Q2c1ZJZU5GbFF2Yld1LWsyNzhiZHhscUFsbUE?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T13:01:00+09:00",
       "isNew": true,
       "tags": [
         "AI"
       ],
       "place": null,
-      "eventDate": "1月26日"
+      "eventDate": "12月22日"
     },
     {
-      "id": "b9309f7b8bea",
-      "type": "news",
-      "title": "アンソロピックとオープンAIに「爆弾級」発見の中身／沖縄・OISTでの1日",
-      "url": "https://ascii.jp/elem/000/004/458/4458244/?rss",
+      "id": "d4e076f10a68",
+      "type": "event",
+      "title": "トドオナダ、「AIに覚えられるプレスリリースの書き方」を4ステップで学ぶ無料オンラインセミナーを12月22日（火）に開催",
+      "url": "https://ascii.jp/elem/000/004/458/4458997/?rss",
       "source": "ASCII.jp",
-      "publishedAt": "2026-12-07T10:10:00+09:00",
+      "publishedAt": "2026-12-08T12:57:09+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null,
+      "eventDate": "12月22日"
+    },
+    {
+      "id": "57fcd869629f",
+      "type": "news",
+      "title": "DXアドバイザー業務に係る公募型プロポーザルの実施 - トラベルボイス",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vdzZ1NEZPdXRZNVBJNEw3VDdsbmR2RVpzSkxuWEwwbVNuaGlRcHN0QjVkZ1ZxeWdLQkNRd3N0YnFWRFpLblAzQmlmRy1sVlR2?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T12:35:28+09:00",
+      "isNew": true,
+      "tags": [
+        "DX"
+      ],
+      "place": null
+    },
+    {
+      "id": "404ac8e7d649",
+      "type": "news",
+      "title": "ジンベイ、「AIエージェント博 2026」へ出展 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RbDZuT011TnpPbFZsQ1g4OExkVV91QkpScnFKM2dMR0ZwOUIxb0JnUDVVM0hwaTJoODM3ME5RQmJ0djRwOHhVc0tmSWZxVnktVlFnbzlmc3lPTnRxV0FmcVFSX0hOMHo5THZPUUdwRlhTSGZuYjFWVW4wNA?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T12:21:31+09:00",
+      "isNew": true,
+      "tags": [
+        "AI",
+        "エージェント"
+      ],
+      "place": null
+    },
+    {
+      "id": "58c25a4e9424",
+      "type": "event",
+      "title": "SYNQAI、関西5商工会議所で生成AI活用セミナーを開催。延べ119名が参加、中小企業のAI活用ニーズをまとめたレポ - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41SFYzSnV6Z3E1NUx2TTN6RDRyc0pqYnhkMUJvLUFqazViMTNWamxoUFJMXzNFYWlyMTBaSHJxSTZXT283Qmg5RkNDZFNrNEZOMkVOOVltc2lBZ21USzREeUlENGtvVDNG?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T12:21:24+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "5f7edc658cf7",
+      "type": "news",
+      "title": "AI開発会社カオスマップ2026を公開｜法人向け30社を5カテゴリーに分類。AI導入の課題は「専門人材の不足」が50.1%で最多 - 松山経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Sb1dRZUwyVHJTSkJNQktEMXVFbUZIUXdSZ1FvYWRLdWxMdVZ1aC1WWVRMZzQ1clhpSzgxV203RFUxVlJ1MTJydVZKTXVZSEhLSkxVcHZLVQ?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T12:19:53+09:00",
       "isNew": true,
       "tags": [
         "AI"
@@ -70,25 +348,12 @@
       "place": null
     },
     {
-      "id": "27828fdc0d63",
+      "id": "4bb5f6f8086c",
       "type": "news",
-      "title": "Fairy Devices、コンピュータビジョン分野の国際会議「ACCV2026」  にスポンサーとして協賛",
-      "url": "https://ascii.jp/elem/000/004/458/4458437/?rss",
-      "source": "ASCII.jp",
-      "publishedAt": "2026-12-07T10:00:00+09:00",
-      "isNew": true,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "d0f100be5cdd",
-      "type": "news",
-      "title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/",
+      "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
       "source": "ITmedia AI+",
-      "publishedAt": "2026-12-07T09:47:19+09:00",
+      "publishedAt": "2026-12-08T12:19:32+09:00",
       "isNew": true,
       "tags": [
         "AI"
@@ -96,16 +361,890 @@
       "place": null
     },
     {
-      "id": "6a768da044c4",
+      "id": "7aa43a9acece",
+      "type": "event",
+      "title": "社内のナレッジを「十分に活用できている」企業はわずか5.7%｜矢野経済研究所「WHATSセミナー」で代表・澤村が独自調査を解説 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FVHBHVUstd2JUSEZnSVpRRllYYlhYV01qaGtBQ1F4WlNsNENwTDY4azZOUkpneHN2TXlmTVRxQkt6SEMzUkRWakZVajF6eTNMeEstRUctMGpiTHpDUFF3LVB1Q3M4ZXVuMUE?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T12:10:01+09:00",
+      "isNew": true,
+      "tags": [],
+      "place": null
+    },
+    {
+      "id": "99550b284182",
       "type": "news",
-      "title": "“自称ソブリンAI”のあきれた実態　「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-07T09:45:00+09:00",
+      "title": "東芝、「Generalist/CM」に生成AIでスキルマップ草案を作成する機能を追加 - クラウド Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2dWFSMUF5UjJsdmk5ZTJRa1RRc0RyRk5wb2ZqaTVhZ2NYOHpQelA2eWFaUm5BZGlfRUFseTZYTG1FREdTblBoODRUdUNvZ01QeW00STE0OFFzZERtSDlLMGtJekJ5elk?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T12:07:00+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "51f95c62d3be",
+      "type": "news",
+      "title": "NRIセキュア、企業のAI活用を人材面から支える「AIセキュリティ人材育成プログラム」を提供開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FNE9aQ1BVZUpEd2hRQzlqeDd4UWxOMHpJM2xsOTE5amI5WGtERlpZQklkdHFtdVptY0EzUjBSTjN4UVBLM0JCaXdDbFB1azQwMkhYZDZrUzZWYmpVNVdXeFFaT2piMTFhMXc?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T12:00:02+09:00",
       "isNew": true,
       "tags": [
         "AI"
       ],
+      "place": null
+    },
+    {
+      "id": "acc04885b345",
+      "type": "news",
+      "title": "AIで「ABC予想」も証明か　Anthropicの数学者がXに投稿　リーマン予想に続き",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-08T11:47:55+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "10d5513fb58d",
+      "type": "news",
+      "title": "Alibabaが動画生成AI「HappyWan」をリリース、最長45秒の動画を作成可能で参照コンテンツは最大70個入力可能 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUZzJuWHB4QU9OeFdXNU5jYzhoV0JRT1ZSV2NPZFFER1ZBb1lkYUhmelAwYVhWcG4tUXFzOHh2elJqT1M5aE8xYWtwTWJBMkpoWUJzTGY1QU1MTkZDaVlYdzAzTkJkQTFiaUdUcFRUb3I0cVBzSUZoLWRfT0c?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T11:46:00+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "3ef1d6753c5c",
+      "type": "event",
+      "title": "「新技術セミナー in 徳島 ～AI・次世代電池の最前線～」を開催します！【参加者募集中】 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50T25BY3JEVkZaTl9YMzNVVHpZSUZTZWxpZm05Qms4Z05PZUdJSi15bjhJMjI5UE5WTUtNMXZpQ3psZ2ptSlZnZDd6V0IwUWVMenc?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T11:14:53+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "68ec046c690e",
+      "type": "news",
+      "title": "生成AIデータ分析サービス「GENELYST」 自然言語による業務アプリ開発機能を提供開始 ～社内データを活用し - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16M1VQZ0l6NFQ2VVpQckFnMXluTlFtaDMyMzdOMEtIcHlrT1UxSzJSRXRaWk9LMUFzOWVZNHc4LUN6a185bU56cXBqZHhRLVRjYnc4Z3E5SG93aWRnTlBzUU9ZeVVwMnc0?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T11:03:21+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "1459b1234921",
+      "type": "news",
+      "title": "障害福祉現場向けDXアプリ「AI支援さん」、操作の疑問をすぐに解決する「AIヘルプデスク機能」をリリース！ITに不慣れ - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jVDc0TGdYSmdhQkNndGF0a0E4ZHo4dFRwT0F5VG5mY1Y2OEhKekNFZ3llcDNmVFVNanFrY2tyYzFsYWUxcTJjejM0b09kUGtvX2N6ekZyVVV4X1d4S2VqVGR5dzhPSGR2?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T11:00:20+09:00",
+      "isNew": true,
+      "tags": [
+        "AI",
+        "DX"
+      ],
+      "place": null
+    },
+    {
+      "id": "048940bee391",
+      "type": "news",
+      "title": "スマートスケープ、GUGA加盟を通じてAI人材育成と安全な生成AI活用を推進 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NUjhLenZmdFduNEhDT1luSVpKYkFkVjZBQmZTUTRCTkhHeHJfRndqUURrdmJGMkhQZ3haU3pRQkprNWY0Zm9GQ1lRWktyMUV3UDQzMGhjZ1lOdThKUWpBRmVfaWVQZzdmT0E?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T11:00:02+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "80d79e98d3f4",
+      "type": "event",
+      "title": "フィジカルAI社会の実現を加速する、国内唯一のMEMS専門展示会MEMSセンシング&ネットワークシステム展12月16日（水）より東京ビッグサイトで開催 | MEMSセンシング&ネットワークシステム展事務局のプレスリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jUVJZSjZwQ1BhSm15aUpfbWlubncxVHRTdnMzRmlYcWFaUW8xcllaSU9UYWxON2hJQzQ0T1dTOEh4bThvdU5qZG9rNlc0OXFVSE1YdXh4dkJTYnJQLTNlbm1fZ0RDSWh1bHc?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T11:00:02+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null,
+      "eventDate": "12月16日"
+    },
+    {
+      "id": "15086b7c6228",
+      "type": "news",
+      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現　「ChatGPTforce」発表",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-08T10:42:11+09:00",
+      "isNew": true,
+      "tags": [
+        "AI",
+        "ChatGPT"
+      ],
+      "place": null
+    },
+    {
+      "id": "488d87e35351",
+      "type": "news",
+      "title": "小売業向け生成AIサービス「ChatSense 小売」リリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pYU9jZWlfbmlaZG1tbzRodno5Mmdnb1pYcjd4c01PRmVPbF9KbkppQmtvRlpMZkZWNEhtdThvaHB3eTJIQkRjalhsOFBEc3U4VnR6aVV4UThFMHpqckgxaE4xTHZxeldJY2c?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T10:00:02+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "8fc13a326b3f",
+      "type": "event",
+      "title": "【12/9（水）オンライン開催】「自治体の人事・人材育成のDX実態調査」調査報告会に、賛助会員の株式会社VOSTが登壇 - PR EDGE",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE43VkwtQTV3bDI1VTJUZHlzWkRYT29iSWp3aHNEaWo2NkhmSGxMb2IwOHdIeENsV0pqWWotakdsYXh4Zw?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T10:00:02+09:00",
+      "isNew": true,
+      "tags": [
+        "DX"
+      ],
+      "place": null
+    },
+    {
+      "id": "9020845e944c",
+      "type": "news",
+      "title": "コードの9割以上を「Gemini」で書く――JR九州はAI活用を“一部にとどめない”ために何をした？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news020.html",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-08T09:45:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI",
+        "Gemini"
+      ],
+      "place": null
+    },
+    {
+      "id": "2988953d23fc",
+      "type": "news",
+      "title": "メガゾーンクラウド、米企業AIを韓国で独占販売 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNVXNqUGVMQVFqVEluZHZOSzBTX2Z1ekI1bGhUV0xmVmctbXdWN2NIY2dzZnJsR3VKbXI4MmhKS21rcnJNZGlrd20xMWt4MDdpYWxHai1sVUJNWTNIZkRxWTNobnpqMmtCUVZ5Y1dEbTlySlQzT0tqLXBB0gGOAUFVX3lxTE5LVVVhd29mQ1RrZW1Ccmh5bDVuU1lGXzJOdkJqRW9HdVJkWVFjUmtwdENoS0Ezdlc5bl9JSjZGMXY5Z3k5bTJUMDllbWczM1JHOS1zaDNENW8tbTdZbmJYcDE0SVNoWVZNd2xqa2Q1TGwzX29fb0dNMndVeXYyRFZmc1VWYlFzeTJvZmpXYlE?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T09:44:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "7a2c8d17178f",
+      "type": "news",
+      "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力　スキルや指示を持ち運べるように",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-08T09:30:40+09:00",
+      "isNew": true,
+      "tags": [
+        "AI",
+        "エージェント"
+      ],
+      "place": null
+    },
+    {
+      "id": "cd44ea88c49e",
+      "type": "news",
+      "title": "およそ7割が勤務先で生成AIを本格利用 - @DIME アットダイム",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9WME9YQ0podWlWM0JaV2ZnVTlJaElMaV9rbEtwMTZhdERkRWtGVlNoU25tSk5tWmZ0c09JWFR6MFl1cHRF?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T09:16:15+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "38add4d554e9",
+      "type": "news",
+      "title": "「dots使えばPlusプランの元取れる」――OpenAIサム・アルトマンCEOが勧める活用法",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003806/",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-08T09:13:28+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "39771946382d",
+      "type": "news",
+      "title": "AIコストを「推論費用」だけで見積もると最大6割ずれる　IDCが挙げる6つの見落とし",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news014.html",
+      "source": "ITmedia エンタープライズ",
+      "publishedAt": "2026-12-08T09:10:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "2a4e1d0dbdde",
+      "type": "news",
+      "title": "米国のZ世代労働者、半数以上がAIへの不満から退職を検討",
+      "url": "https://japan.zdnet.com/article/35255981/",
+      "source": "ZDNet Japan",
+      "publishedAt": "2026-12-08T09:07:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "ec8fac6e5a9d",
+      "type": "news",
+      "title": "MUFGは「全従業員がAIを使いこなす企業」へどう変わる？　裏側で進むIT基盤刷新",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news030.html",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-08T09:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "d2106c5fe806",
+      "type": "news",
+      "title": "MUFGは「全従業員がAIを使いこなす企業」へどう変わる？ 裏側で進むIT基盤刷新 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsS0pYYW5WdFhUYi1ILUdZN1hQTFpJb2N0NVUxb3o0NncwbDhWd2s4bXJfbjl0bUZNbWFhYlc5U3Fxb2NaTHlxM0VtYy11TzE0OE1pRWZ6dHlUTjZWSWg2UDBBR2lfNXZFaGRkVl9vbGZudw?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T09:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "786802362275",
+      "type": "news",
+      "title": "「AIの自己監視、制限を一切信じない」　“形式手法”で変更を検証するOSS「OpenShell」の仕組み",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news027.html",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-08T08:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "d1400d4b9fb4",
+      "type": "news",
+      "title": "3万円のAIサブスクで最もコスパがいいのは？　米企業が試算",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003802/",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-08T08:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "49554afe7a78",
+      "type": "news",
+      "title": "AIの費用を成果に連動、予算枠で支出も制御　Zendeskが新料金",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news058.html",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-08T08:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "36666e4bb389",
+      "type": "news",
+      "title": "中小企業が求めるAI人材「業務改善・自動化」が49.7％、専門的なAI開発は14.7％｜JITSUGYOが独自調査 - AGARA 紀伊民報",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCU2hHLW4zX0Q4a2I5aXhIQW9nVGRvd2Ixdms4U2ZqU1g5UjZ4QXhONVpjSkxpb3RZWnlIaDgwMTJwb3JOTlhTTmxXZ3hOSnM?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T07:10:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI",
+        "自動化"
+      ],
+      "place": null
+    },
+    {
+      "id": "8f781d8e556d",
+      "type": "news",
+      "title": "日程調整「3時間→1時間」に　Anthropic日韓“1人広報”が明かすClaude実践術",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news021.html",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-08T07:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "Claude"
+      ],
+      "place": null
+    },
+    {
+      "id": "0208651a5b25",
+      "type": "news",
+      "title": "仕事まみれで超多忙な徳島県庁　「Gemini、Pythonの野放し開発」が現場を救ったワケ",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/08/2000003789/",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-08T07:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "Gemini"
+      ],
+      "place": null
+    },
+    {
+      "id": "9c7a41caafa3",
+      "type": "news",
+      "title": "ガーナチョコレート担当「業務に追われる日々」　目視やExcel作業→AI導入でどう変えた？　成果は「社員50人分」",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news051.html",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-08T07:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "a4d2baf79a3d",
+      "type": "news",
+      "title": "昔からのシステムが“足かせ“に　マクロミル「システム刷新」、途中で“方針大転換“もうまくいったワケ",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news052.html",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-08T07:00:00+09:00",
+      "isNew": true,
+      "tags": [],
+      "place": null
+    },
+    {
+      "id": "584cf9b26617",
+      "type": "news",
+      "title": "数百ページの調査資料を「数分でパワポ化」　矢野経済が「レポート1400冊をAI化」したワケ",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news036.html",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-08T07:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "a239d3d16cc7",
+      "type": "news",
+      "title": "AI機能でMicrosoft 365を上回る製品は？　中堅・中小1300社調査",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news071.html",
+      "source": "ITmedia エンタープライズ",
+      "publishedAt": "2026-12-08T07:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "3832df08e50a",
+      "type": "news",
+      "title": "顧客の隣で存在感を増すAI、IT部門は何を整えるべきか？--部門横断のAIエージェント運用とガバナンス",
+      "url": "https://japan.zdnet.com/article/35255530/",
+      "source": "ZDNet Japan",
+      "publishedAt": "2026-12-08T07:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI",
+        "エージェント"
+      ],
+      "place": null
+    },
+    {
+      "id": "bd16ea438918",
+      "type": "news",
+      "title": "ITリーダーの84％が認識…AI活用の“次なる難題”、ガートナー流「4つの打開策」 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sQ3hGSzh0ZUt2SkNDTFJFVmtEWHNlcEJneWJLQjNsWXBJeDJ4Y0I5LVpad2pZbFdBclhlNlpRbzBxLVhtREQ0NmZmYXJ0aEt1S1NZ?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T06:10:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "0e953bf434d6",
+      "type": "news",
+      "title": "AI投資拡大とバブル懸念、ドバイで世界大手が展望 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzV05qdHB0MjlRVnp1bTc3VFNBS3phakdGZjJ0YWplcXdFMkFHRFlCbDVZQkVmSHE3eDlLTjQ5NVJZNGhLX1c5dlNXc2FpbVVSNF9RdmJYcDdWeUhTVk9oOWJnMmdodVBITmVXZmJfSldrbE9fckExVF9B0gGOAUFVX3lxTE5XOUowSVR2UVhYeEVodENWYkxfT3hrbF9WeDR2aVhVNVppY3NBZHZxcEhmUTI2cGFjNXIwRlhXUlAzT0tjWlk5Z2c0VzdZMElxTm9DT1dXa0F4VVJZbGFibHgtaDgyZ01XdVYwelpRMDBGMlZfVHBzX3JmVjZhbHQtcHNNeTBPVHVkMWZTdFE?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T06:01:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "593311b7110e",
+      "type": "event",
+      "title": "岡山のAI展示会「坂の上のクラウドフェア2026」で登壇。AIスタジオジャパンがオープニング映像をAIで制作。動画生成AIを語る。TapNowパートナーとして特別特典をご用意。 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQQnJBRWUzTHR3bVd6VEpuOE5kWW51ZDg4YVlLV1dRaVZFd0t0Ykhka0djZWtLSTQ0WlEtZXRiZ3otaFZTWkt6NXoxQXd4ZDdXZHcyV2M1Y2xteFhub1l0dkYtUVpsdmR5WVBJdzFJUQ?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T06:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "403c993c8f30",
+      "type": "news",
+      "title": "ワークラボ、ベトナム現地法人をダナンに設立 AI・DX推進へ［日系］ - VIETJOベトナムニュース",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qeVdDd0Npc1Y3QWFfbS1CdUVoNEFPMGZpaTM5NS1VNHlyN2lvRHdrZWEtdFhYNWx0M21qZXlzQXZmWjJxaFByeGVaMXFwYVQ4UjRMUl9CZl9ad01uUjdNY2JQOA?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T02:21:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI",
+        "DX"
+      ],
+      "place": null
+    },
+    {
+      "id": "5e075b360514",
+      "type": "event",
+      "title": "不動産テックEXPO 規制緩和や積立金運用を マンション管理の課題解決へ - 住宅新報",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YWkVlQ1VUeUk1emMwOHNwNHRtQjJ3Y0xuUWt3NnNpaEdkQkozMzNvQXVOdndWWVlaRU9TMnVRemNxOVJrZXVmcnc1Y1Zacy1YREE?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T01:18:14+09:00",
+      "isNew": true,
+      "tags": [],
+      "place": null
+    },
+    {
+      "id": "15fad65c68e2",
+      "type": "news",
+      "title": "AI, robot và vệ tinh trở thành tâm điểm triển lãm quốc phòng Hàn Quốc - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS3h0eWhDSzBIamEzZUxxZTZnZDNTWEI3M1NfRWxual9jUTluTVF0RW1jSjA1SFJHMUNIX19aYUFPWXhLZ1ZLVFBoVWxYU3NyZ0ZrVEtoVG5ndVg3R3YyRUprUWZkNDl1R0ZnQzFNWXpWZktXejRPLVVtNGRaTW51WEkxVUVMVUU0MU02TXNROEhMUVpvTENadTFB?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T22:48:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "a3735d4213e1",
+      "type": "news",
+      "title": "【TechSuite株式会社】TechSuite株式会社のAI検索最適化（LLMO/AIO/GEO/AEO）支援サービス「AI検索パートナーズ」、「イプロスAI 2027 冬」に出展 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tWENaejREZVYzbERYUnBscDVPY0tMdnJvVEVadWlfaHBYQ2p5S2dYNlZxRmFpNEc2N0l3ZEE1VUtzMWNZcXhoclJKQi1pcjZ3U011Qi1zdUszdWwybFhGYzBwcFFQckV2R0E?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T19:59:26+09:00",
+      "isNew": true,
+      "tags": [
+        "AI",
+        "LLM"
+      ],
+      "place": null
+    },
+    {
+      "id": "122c87d4c266",
+      "type": "news",
+      "title": "【漫画】就活での生成AI活用、企業の受け止めは肯定的？否定的？ ここ数年で状況は劇的に変化 むしろ活用法を評価対象にすべきとの声も - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SMzY5RnJRcTVXalp2cEJURi00Z05nN1FsWmdPekR0SzBSSmp6SmNfTTUyUDZpMnd1RnpaUUludElaZ0lkR0ZtWlJJNlhwbzVIYjB5TTlZSzFleDNUWV9MMUk4U1RLUGw2elpuTy1SQW9tMWZ2MGVMNmdmN2RyajA?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T19:30:15+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "858ed5ae1bbc",
+      "type": "event",
+      "title": "株式会社if、2027年1月の「AI・人工知能EXPO - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGcVRHNWxldUFlQWxVRW9BZ21RZjJUSzloV04tQmxpSzBNVUNWR01iSUtyVHRueFJFWGZKSWJMYnpJdDYwV01kRE1XQnV0MVVyN3AwYXNGcmZiTjc1QWhHM3paZ0s2TDUwblNFNlJXNDJLbUw0MG8wOQ?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T19:15:33+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "06a7e3603a19",
+      "type": "news",
+      "title": "生成AIで効率化の実感は7割超、ただ売上・利益増は1割未満……“稼ぐ1割”に近づくには？ - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qckNFNGppM0w2SktlQUZLRDZPX2VFTmFRbGhqWXRnNV9ZRzZDRmxrYlBTaG4wWXcwMzVyZU9EYjJqQ3RvZlQtdi1LVUtJaF9RLWNPZnM1NWstZFZ5dFlkVWJaaEZkaEhuVEE?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T18:46:33+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "3ed435425e85",
+      "type": "event",
+      "title": "MakinaRocks、防衛展示会で艦艇整備・図面AIを披露へ - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6R3FVbENQbU40UE9ELTZmSi1fbEJjOE5ha1JEaHdIYTdTTkx3eWY0enZkbzZrMEh6eXFwZlZnTXJKcjItM3RyMDV4Si1mOUYtdWlsdUxncDlaQUcyNW5FVExoSlJkRTYzWTV0MmtCcVFIZFpSQzBudVNn0gGOAUFVX3lxTE5FQXpBV1Y0X0NwSEtKdHBkMy1KTVlJQlVxVkI3Y0FZMWNmeEdwYW12TGg3RDduc09XUExyMzNzdk9zYW50a25jXzIyMXlURTlNaDZKeXRLaEhrb2xUWGw1VHFmZk5MRXRHcHNNcS1NRkwtVDdQTjk5Y3loTjl2emRmOHdZZHItZXl1WDlPS0E?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T17:49:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "639cd984797a",
+      "type": "news",
+      "title": "「目を見て話す」卓上AIロボット、国内クラファン開始　表情は1000通り以上、声や性格もユーザー好みに",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003788/",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-07T17:21:18+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "8f5f8bed5b82",
+      "type": "news",
+      "title": "AIエージェントによる内部脅威が2027年の主要課題に--クラウドストライク",
+      "url": "https://japan.zdnet.com/article/35255954/",
+      "source": "ZDNet Japan",
+      "publishedAt": "2026-12-07T17:18:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI",
+        "エージェント"
+      ],
+      "place": null
+    },
+    {
+      "id": "164b0de72d4f",
+      "type": "event",
+      "title": "ホテルのデータを経営の高度化に。AIデータとナバックが提案する安全なAI活用の第一歩。ホテル業界向け展示会でセミナーを - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlM2p1LTRwZlhmc1p3U0U2OHZNLWNZbi10cFhRankxajlNRkNRU1UtZTN1SVhXaXpIdmRKUEx0dWI4QlQwR24tTkdjMlBFVkNKUFFxaUh5RHJ3dHp3bDVQaVp3M3l6UQ?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T16:51:12+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "e715e0076c3b",
+      "type": "news",
+      "title": "BtoB営業のAI活用ガイド2026年版を公開、【無料資料】業務別10の使い方とプロンプト例・生成AIの社内ルールのひな形｜Lead Dynamics - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MZUhQVFdVcVZFaG5mYllXVEZZbGtQNWlwS3RUbk5tNzBhM0VrZVMzZmQ4bWVJRVl3MU5mTld4d2liTjFkckFOZ0dpUnZUVXNseWlxZEQ5eF95d2xtZkFENC1KNEJsNzRNb2c?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T16:09:09+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "b3dc061eb843",
+      "type": "event",
+      "title": "【12/8開催】DATAFLUCT、製造業向けオンラインセミナーに登壇。「分断された製造データを、AIが使える資産へ」をテーマに解説 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwN1pvX0Ztc0hTWldVN3lCSzMtSFR0Z0VVNHN1MGRwNDJ0ZTRjUXFwOE9OeDhoWGh3b1YzZzNUWGFQbVVodEFDODF0SGFUdHhzYjZMb1hJLUZncWZ0OTlEcDQwNXNNeV9vVHc?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T15:51:45+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "98bfecb92b24",
+      "type": "event",
+      "title": "【開催レポート】ＧＸ研究センターセミナー「ＡＩと数理が拓く、ビジネスの未来 ～ＡＩベンチャーと保険設計に学ぶ、知の社会実装～」を開催しました！ - 宮崎大学",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1UWJhcHFQMTdpeTZrYlEyTnRSNDY0TVdfTnFUWXNuaG9YajVlYzRwZkhtOEE2cU0zaVRQVXZrY0xCWUtnVTZ4RWRiU3pCNGJBMk9KUk45TmtBQVc4d2c?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T15:43:38+09:00",
+      "isNew": true,
+      "tags": [],
+      "place": null
+    },
+    {
+      "id": "568afaaded58",
+      "type": "news",
+      "title": "イベントレポート：GIL Global: Japan 2026 生成AI時代にこそブランドが効く理由――「花火」から「たき火」の経営へ | CCL. - 日経BPコンサルティング",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HeVNMbWJfQkkxNGl1dUtvTW9DeEJ1eUwtV2RmbkN5eER2M29JUXlWSUVaUnhwNjc1aU1nalEweTExcmhlTVZwa29YVmsxbHQ1bG02a2kxUk43SlVFcjFaZQ?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T15:33:29+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "b32283903c7a",
+      "type": "news",
+      "title": "AIエージェントの「マルチベンダー連携」、何が足りない？　ERP最大手SAPの答えは",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-07T15:30:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI",
+        "エージェント"
+      ],
+      "place": null
+    },
+    {
+      "id": "4ae865842d4f",
+      "type": "event",
+      "title": "大塚商会、IT総合展示会＆セミナー「実践ソリューションフェア2027」を開催（BCN） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PUEtnSzZWRTBFQTVJN1VGU0lGR09TdXEyYlp4ZDZ0TExyRWZsYmNjV3hsaDVPQjRzVUV1TF9nS1BUTGpEWGZZYTY3NkM5N3VQOWtEU0pHWlFhRk01QXRIekpJeHY0cDd6cnVfTFI1S3lEUXNHRDg0anVQWXZSb3c?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T15:10:00+09:00",
+      "isNew": true,
+      "tags": [],
+      "place": null
+    },
+    {
+      "id": "91c4b8ec27c0",
+      "type": "news",
+      "title": "国産AI×複数エンジンで“発言裏取りチェッカー”を作ってみた #Sarashina #Haas-ja #PLaMo #LLM-jp",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003768/",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-07T15:08:25+09:00",
+      "isNew": true,
+      "tags": [
+        "AI",
+        "LLM"
+      ],
+      "place": null
+    },
+    {
+      "id": "52ace5dd89c8",
+      "type": "event",
+      "title": "情報セキュリティDX EXPO 大阪 | イベント・セミナー | LAC WATCH - 株式会社ラック",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RVW5Oa1V2UnNwSGdGUTZBZVYyd3g5bWh3ZXp5LV9uMFNjRjAtanZpN3NmYkJDSHVZMENlVHJTVmJEelQzWXpVSkx1ZVhwMnBQN0dWckxoYkR3RXNaUi10eXNxa2pGYTlr?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T15:02:28+09:00",
+      "isNew": true,
+      "tags": [
+        "DX"
+      ],
+      "place": null
+    },
+    {
+      "id": "46f0685e090a",
+      "type": "event",
+      "title": "国会議長のトラン・タイン・マン氏が、書籍、テクノロジー製品、そして立法を支援するAIに関する展示会を視察した。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZXVjX0hvOWhUeTFXQXFxSmJWTGloRGdnT3J1N2o3SEcyTUZETlhmdjY2bmpReXNCN1lEUHJDT25yZFV2SmNFRmlMei1oTzVSRjBuTnZFeHQwbzFSdnpGeHkya0RyZk1fY0VJaXBRb2x6OXNydzM3eUlYWWsyb2ZwWkM4OXNTMnVIaHRWY1E0UnFKZXpmYzNmTV9HVHJ1QWNRcE5TTXZJRFdEcDBxLVBaWnpJWVdISjBCbGhuQ0VDUzVDR2ZXeWQ5Ukp5ellndUFWSnVpbHhiMA?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T14:25:14+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "08c9dff4804a",
+      "type": "event",
+      "title": "営業は、人に戻る。営業責任者向けカンファレンス「BtoB Growth EXPO for Sales」を1月20日開催 ─「何をAIに渡し、何を人が担うのか」の実践知を一日に - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04a25pYnB6VDFmdlE3OGFDUWtWQkxGeEJFd3lSR0s2a1VfRDl6elhhbDVvR2NRTk1MLTVuaGFobzVjM19kLUVvQUtkZkJMdExKcVIzZ0FUTDg3ek9HeGN6cHNtck93SS1idXc?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T14:08:57+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null,
+      "eventDate": "1月20日"
+    },
+    {
+      "id": "fa3f9e841c46",
+      "type": "news",
+      "title": "富士通のフルスクラッチ国産モデルは「蒸留を一切行っていない」　開発者が説明",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-07T13:15:08+09:00",
+      "isNew": true,
+      "tags": [],
+      "place": null
+    },
+    {
+      "id": "6db38c4fb9ac",
+      "type": "event",
+      "title": "プレゼン自動化AI「TALKsmith（トークスミス）」を提供する株式会社LOOVは、株式会社Growth DXと「Eight EXPO 2026 冬」に共同出展します - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tUVl5TlZ0ZWFoN25VM2wwZ2FTU216OWRQTnc4Q3hKd0lSekxCUU14NklNYldIdWsza2xpWUZOc2RBWUVjRnhhdXVlSVVSY0ZqOU9nQ0dYVVhZdVRPQzA5M2NrLUM0b1hZTlE?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T13:10:01+09:00",
+      "isNew": true,
+      "tags": [
+        "AI",
+        "DX",
+        "自動化"
+      ],
+      "place": null
+    },
+    {
+      "id": "8dc3322fbaf3",
+      "type": "news",
+      "title": "利府町DX人財育成基本方針の策定について - 利府町",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOGNtWFg0d05nQnRRYVJHbTJ2MnRvdDZWWkI1MkZaS0dWZ0lOdGVpYldmSU1aWE5fbVJveEVfNTVEeFZ6a2NZRm9reE1NMkVIYXVoZWtBckltc29HeE1XcUZXT1NFN2R0SGFsMnFTSnh2ZWhPMWlMcnRzWDBCc2FaXzJ0TEc2bm5yQVM2cWU4TDBCYWpEblpVbk5n?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T13:09:41+09:00",
+      "isNew": true,
+      "tags": [
+        "DX"
+      ],
+      "place": null
+    },
+    {
+      "id": "0dc6819c6546",
+      "type": "news",
+      "title": "マクニカ、川崎重工業の内製開発によるDX推進を伴走支援 - アットプレス",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aUERCSVlya19jeXdubzFhd2hyLVhrOXcwQTJmaHFZcVk5WmNad0FITlVCTHRFRU9Wc0JtV0RPSVBTMEQxeV9uRFNDMmJIdVE?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T13:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "DX"
+      ],
+      "place": null
+    },
+    {
+      "id": "d66e44d41f58",
+      "type": "event",
+      "title": "【12/21アーカイブ配信★11/18開催セミナー★】｜Road To 2027｜楽天・Yahoo!ショッピングカンファレンス 〜AI活用・SEO・広告・セール対策・リピート・物流 ——二大モール攻略の“最新”をすべて学ぶ - ECのミカタ",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RNzB3QUdjOXMyUG1VOWpwY0tYTXd1RjN1ODk5VnNqdXJSTUU3cGMtLTFuaVpSaDlBTmVzUGZzWTBHUndhVUFrNmVB?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T12:24:43+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "e3dec00a917c",
+      "type": "news",
+      "title": "米国・欧州で相次ぐ「エコな生成AI」: チャット100回で1本植樹する新興も（オルタナ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qLUdBVmQ2WTlabEE3WkZadWlCb3R0ZGt2SmY2em4teVd4MTRleUd4bUg5dEZFZWVCZElvYVBzLUNOMTYxWkRMWnFZbVBrZzBsejUzMVg0X3VkMTJYTGJzZnRsVzBGQ1AxVjRRTHJfdlVrYS1PeDBYd3Q5VDJiOFk?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T12:01:42+09:00",
+      "isNew": true,
+      "tags": [
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "ae5fa2ce93b7",
+      "type": "event",
+      "title": "AI CROSS、「Eight EXPO 2026 冬」（12月16日・17日）の「製造AX 導入・推進展」に出展 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxcVlQN2xoYmRGNmF4bWx5cXFhQTAwVEtvVWhfZGhtMThoRUQwWkp3RTM0Zzl1VWpUUXdSZVRNS0pSZ2U3SlFfaTdtN1VMMWlwVjVmdjFWS0pYRTJiVzVUUVU1Wl9lOTVwMnc?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T12:00:02+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null,
+      "eventDate": "12月16日"
+    },
+    {
+      "id": "2ec4ccaaa82a",
+      "type": "news",
+      "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-07T12:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "9ec198116fcf",
+      "type": "news",
+      "title": "ごく普通の街が挑んだkintoneの全庁利用 下妻市のDXは絶望の“トリプルゼロ”から始まった (1/2) - ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56UU05eHNablN1eWpmTWIwU0xaal9MZlZrdzZDa1ZWaDZzV2hKaDE1ZlJuZ2NHZDE2Q3dwckQ4clVranR4THJUQnpSQmxsU0NFUUZrNA?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T12:00:00+09:00",
+      "isNew": true,
+      "tags": [
+        "DX"
+      ],
+      "place": null
+    },
+    {
+      "id": "fe680ece0873",
+      "type": "event",
+      "title": "【参加無料】「AI時代、今から公認会計士を目指して大丈夫？」特別セミナーを12月24日（木）開催！監査現場の最新AI活用と合格を近づける「AI勉強法」を徹底解説 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOUWRicDRjUjlQclRZLUpkY05PdUZWM0EtcUdaNkMwSndyQXpVUzZGYzRUa19MaHMxdW9DODBwRUZNZ0NMbTJUc0xlaVVaalBKQkJIRGpsYUtrVXo3N09UN0l1MEVmNjh3anc?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T10:07:33+09:00",
+      "isNew": true,
+      "tags": [
+        "AI"
+      ],
+      "place": null,
+      "eventDate": "12月24日"
+    },
+    {
+      "id": "4dbfa5355442",
+      "type": "event",
+      "title": "IT総合展示会＆セミナー 実践ソリューションフェア2027 開催 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oQVFMTU5vamdpa21mNks2RVhVemNlS0ZKQ3J4RzU2VUlTeUdWVVZVVjlJZ2lLM055UEF4bU5VckpfeUpiWDhnelhOdjRPQzZfX2RHYkJOdno5NXc0VVlISll3VkY3X3VUWUE?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T09:20:01+09:00",
+      "isNew": true,
+      "tags": [],
       "place": null
     },
     {
@@ -115,23 +1254,10 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSktKR2RZSklSV0lrQ3h0V29ZVXdnQzlyc2N2NHNmZnQ5Rkh4WVF6eGdJY2R5d3k4ZU9MSUwxc0VteUxYY21zYUtld0hNajd1T0k4aEZYRHZjTWhZNGVqUkFHcFM1YmpPa3pTZUNKb2QycHpPX0hleVZZM2w0MkJ4UkhWcy1Hc3NETTNqVnh0b2w4Q25EbElYdFExNHpMSUoySndLT2QzalA4NzNYaS1xUDhvU21ra2hQb1NrSnRLQkp3N0E?oc=5",
       "source": "Google News",
       "publishedAt": "2026-12-07T09:15:41+09:00",
-      "isNew": true,
+      "isNew": false,
       "tags": [
         "AI",
         "エージェント"
-      ],
-      "place": null
-    },
-    {
-      "id": "954f4d50590e",
-      "type": "news",
-      "title": "Rableup、GITEX GLOBAL 2026に出展 中東AIインフラ市場を開拓 - 디지털투데이",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUGY4Vk5GV0xpYXhKYi05ZGpOVFczeXdxd0x5UXl4bzljZVdIb21GWk9iWlpxZXJacTN0OUFtQVBTNVRFU2MzY0ZCaEhPLWdjWkN3ekxUczFZSzUwbmlQenFObEk5WExYOFgyWnNLeUF3c1VZWUNyVzFFcm1ZeGFBbFdCX0RZTk5FcFEtQ1J6ZWlRQ1BESURETmNmZndodUh5UE5nR05McVVlQ2d0aUM0NXBPQVc4UzViZVJsMDROdlNuX0tWNHdkaE1lS0lxUG5USzVB?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-07T09:15:22+09:00",
-      "isNew": true,
-      "tags": [
-        "AI"
       ],
       "place": null
     },
@@ -142,23 +1268,35 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhT0tqdlRvU1VWbFFzZ3hwQ2hxLVJnaFZLQmVHRjV4Zkd5NkFaenVuMXd4azZFMUwwZDVKQ0d2NFpoX3k3YUFxNzVpcEFuY29JSU5oLVlyR0N1eWZXNU5XT2tueDVjWmVEaXc?oc=5",
       "source": "Google News",
       "publishedAt": "2026-12-07T09:00:01+09:00",
-      "isNew": true,
+      "isNew": false,
       "tags": [
         "AI"
       ],
       "place": null
     },
     {
-      "id": "72e97933eed3",
-      "type": "news",
-      "title": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-07T08:00:00+09:00",
+      "id": "f648eb37257b",
+      "type": "event",
+      "title": "第1回 生成AI×マーケティング スキルアップ講座【8/25（火）開催】 - Web担当者Forum",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xbUNwYV85cVJad3plMXNnamVfdkNfRWRYUXNOVUQyZkxST3JuZk80QUpLcnR0ODNROExQWmFzYm9iS0k5OXhTNHBGYlA2d3ha?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T08:44:36+09:00",
       "isNew": true,
       "tags": [
-        "AI",
-        "LLM"
+        "生成AI"
+      ],
+      "place": null
+    },
+    {
+      "id": "98c9d50b2731",
+      "type": "news",
+      "title": "NECプラットフォームズ株式会社が一般社団法人自治体DX推進協議会（GDX）に入会。遠隔監視制御システム「コルソス」を活用した防災DXの取り組みを紹介するインタビュー記事を公開 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPcHNpZXJ6WW1hb0U1VlVyVHNGMkRQS2szYm5wSklkWDFxeXVXclh4NmcxTXhuRGRGTl9ISEZxOWpXRjljejdUQkRTaVlvM1BoV3p1WHFMQ0lodWxES3VHcWRySVFWYTNRU3c?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-07T08:00:02+09:00",
+      "isNew": true,
+      "tags": [
+        "DX"
       ],
       "place": null
     },
@@ -169,1142 +1307,10 @@
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news078.html",
       "source": "ITmedia エンタープライズ",
       "publishedAt": "2026-12-07T08:00:00+09:00",
-      "isNew": true,
-      "tags": [
-        "AI",
-        "エージェント"
-      ],
-      "place": null
-    },
-    {
-      "id": "5fbe46848878",
-      "type": "news",
-      "title": "NECプラットフォームズ株式会社が一般社団法人自治体DX推進協議会（GDX）に入会。遠隔監視制御システム「コルソス」を活用した防災DXの取り組みを紹介するインタビュー記事を公開 - イザ！",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wNElKWTdwa3Q5VjlmNzZkcGt3dWdXVE9jd2Nla2FTdlVjV2ZlTnhMNHJWWWdxVUtwMlRIVnJNTmJzNWU5Y0RJcUExbVd3TTN2QjVldXQxNm1MdUwzQ3h0VzRnMVVZVEotVjlHMm8zMW1VTEprNmNhc0tB?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-07T08:00:00+09:00",
-      "isNew": true,
-      "tags": [
-        "DX"
-      ],
-      "place": null
-    },
-    {
-      "id": "71cbc7de59ad",
-      "type": "news",
-      "title": "「書ける言語」はもう武器にならない？　元ニコ動のエンジニアが語るAI時代の生存戦略",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-07T07:00:00+09:00",
-      "isNew": true,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "6717690d0be8",
-      "type": "news",
-      "title": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」　“脱JTC”目指すユニークなDX戦略とは？",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-07T07:00:00+09:00",
-      "isNew": true,
-      "tags": [
-        "AI",
-        "DX"
-      ],
-      "place": null
-    },
-    {
-      "id": "45ab33e3e622",
-      "type": "news",
-      "title": "銀行の厳しい統制下でもAIアプリを4カ月で開発　開発期間50％減、中国銀行の内製開発戦略",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003721/",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-07T07:00:00+09:00",
-      "isNew": true,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "a3c135023ebd",
-      "type": "news",
-      "title": "AIエージェントの成果を分けるのは「モデル性能」ではない　IDCがAWSの発表を分析",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-07T07:00:00+09:00",
-      "isNew": true,
-      "tags": [
-        "AI",
-        "エージェント"
-      ],
-      "place": null
-    },
-    {
-      "id": "2a59023d5a76",
-      "type": "news",
-      "title": "Akamai、AIエージェント向けセキュリティ新製品を発表　基盤の統制機能で足りないものとは",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news010.html",
-      "source": "ITmedia エンタープライズ",
-      "publishedAt": "2026-12-07T07:00:00+09:00",
-      "isNew": true,
-      "tags": [
-        "AI",
-        "エージェント"
-      ],
-      "place": null
-    },
-    {
-      "id": "46c40eada7f4",
-      "type": "news",
-      "title": "AIエージェントの全社展開とガバナンスをどう両立させる？　伊藤忠が明かす安全な実装法",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news032.html",
-      "source": "ITmedia エンタープライズ",
-      "publishedAt": "2026-12-07T07:00:00+09:00",
-      "isNew": true,
-      "tags": [
-        "AI",
-        "エージェント"
-      ],
-      "place": null
-    },
-    {
-      "id": "2f52278f036c",
-      "type": "news",
-      "title": "【検証】ChatGPTで広告を出してみました ~生成AIの広告で成果は出るのか？ - 村上知也",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SYm5FeGZVUjhEeFdKbTZPb1JRSk81LVMxM1NFSS03cjE3cUloRmxMNHNYOE9sLTFHbWVCOXBYSFNHWWFSY3JDNWE3S3M0THNwZDhMWEdKQ1p3Zw?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-07T07:00:00+09:00",
-      "isNew": true,
-      "tags": [
-        "生成AI",
-        "ChatGPT"
-      ],
-      "place": null
-    },
-    {
-      "id": "b6bede4d8127",
-      "type": "event",
-      "title": "AI相手の接客練習が、いま最も展示会の成否を左右するといえる理由（清永健一 中小企業診断士）（シェアーズカフェ・オンライン） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HUEtJQ0cyZ2lMeGVQWmNSbjYyOGozbi1iN1ZESTY2NUtUTGRXa2E5eUlDMEswYzZqakZ1MU0xSy13WFM0eEJQem9oSmRuWEViR0NtUFR3RW9lN2gtMUNVV0tRTzV5b3pJdEJOVUFLSU52MlFFZXZIdUpKVk4wUFE?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-07T06:33:19+09:00",
-      "isNew": true,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "eada6a1ee6a3",
-      "type": "news",
-      "title": "BtoBの情報収集、生成AIが検索広告を上回る！ マーケターの8割超が業務で利用【メディックス調べ】（Web担当者Forum） - ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUnNKamhJZXNaejQ5ZTlGeFdIbFQ5OGE2NkpVLXpQeG15aXFxUm02YjhHV2d2eHp2bC1KLWJwbEdKY3lsMDlHMGZablZlZzlBWmZaNnBFM25XWjZ0V25KSnhOSmVvVmM4ZEgtZlhpNUZtLUVTZHRISjlOb1RMMThvZmE0X0cxR0pidE40WFpXRXp3aVFsMk1QallCdjI5dnhncUFRRkZ1aV9uY2s?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-07T06:13:59+09:00",
-      "isNew": true,
-      "tags": [
-        "生成AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "1a5f13342684",
-      "type": "news",
-      "title": "「Claude」を使って2時間でカスタム業務アプリを構築する方法",
-      "url": "https://japan.zdnet.com/article/35255653/",
-      "source": "ZDNet Japan",
-      "publishedAt": "2026-12-07T06:00:00+09:00",
-      "isNew": true,
-      "tags": [
-        "Claude"
-      ],
-      "place": null
-    },
-    {
-      "id": "32959d822409",
-      "type": "news",
-      "title": "生成AIは儲かるのか？性能が上がっても「月20ドル」のまま…Netflixより高い解約率と企業より利用者が得をする構図 - JBpress",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FZkhQVVVaOFIyWVFhVk80eFpNOWRzdkdERXJQVHRBSU9hWUVTRF9IaW5MY2JTbkZyblNZdzRteURsRVNTUWJVclpPRlRkbU4yN1NRQmx3?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-07T06:00:00+09:00",
-      "isNew": true,
-      "tags": [
-        "生成AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "8f39ee7ec5e7",
-      "type": "news",
-      "title": "Claude Code「今後確認しない」の意外なワナ　公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-07T05:00:00+09:00",
-      "isNew": true,
-      "tags": [
-        "Claude"
-      ],
-      "place": null
-    },
-    {
-      "id": "8b641ee2db8c",
-      "type": "news",
-      "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
-      "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
-      "source": "Publickey",
-      "publishedAt": "2026-12-07T00:58:21+09:00",
-      "isNew": true,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "3faf13869fac",
-      "type": "event",
-      "title": "今週の展示会 2026年12月7日〜13日｜開催一覧 - 株式会社MICE研究所",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jbzc5NzZvdVdPbC1hdHFUQ29xa0syLWt5VF9kUHF0bUk0WnRWUXRCOUcxYm5vSTVEWUVqcThVaGVCNjdrbnZSeWNFVk1vX1QzU3JVelhYZVFWOHNRbGY5SWUwdVlIUDVvY2c?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-06T22:31:28+09:00",
-      "isNew": false,
-      "tags": [],
-      "place": null,
-      "eventDate": "2026年12月7日"
-    },
-    {
-      "id": "37f49eb6dabd",
-      "type": "news",
-      "title": "一般社団法人自治体DX推進協議会（GDX）、自治体の来年度事業の検討に向け、庁内調査の無償支援など7テーマで相談・情報交換を受付 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFY2dWRUROTF8yeVpUSDIyNHhVdjByZjgwX21HM040RzEzQi01cjhOcFgyUS1DRlR2VkFjbEJhSWp1cGlpX1B2N1VpMEF1TkNWLWRPQU1BOW0zRnhLQWhjdUVLUEF0LU9tN1E?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-06T20:00:02+09:00",
-      "isNew": true,
-      "tags": [
-        "DX"
-      ],
-      "place": null
-    },
-    {
-      "id": "d9171d3bd522",
-      "type": "news",
-      "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告　開発企業に3つの要請",
-      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-06T15:38:32+09:00",
-      "isNew": true,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "b46892d94557",
-      "type": "event",
-      "title": "【販促企画課】展示会後のお礼メールの内容チェックにAIエージェントを活用｜Ｓｋｙ Style Blog（スカイ スタイル ブログ） - Ｓｋｙ株式会社",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RU1ZZQWk1cDAyamNweVhZSXZhWUVMUldoMFlfWVo1Nkdxbmd1MHV5XzZuTV9KeWNfVVR4ZDBjenFCUzh4YmtIOUJia19PRFctc0VFR21aMGM0RnZqbkpGYXhn?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-06T12:02:30+09:00",
-      "isNew": true,
-      "tags": [
-        "AI",
-        "エージェント"
-      ],
-      "place": null
-    },
-    {
-      "id": "dc13870b0191",
-      "type": "news",
-      "title": "OpenAIとAnthropic、2027年前半に耐量子暗号へ移行--大幅な前倒し",
-      "url": "https://japan.zdnet.com/article/35255901/",
-      "source": "ZDNet Japan",
-      "publishedAt": "2026-12-06T11:19:00+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "29050ce74805",
-      "type": "news",
-      "title": "BtoB企業の88.3%、問い合わせフォームで生成AIの影響を計測できず EXIDEA調査 - au Webポータル",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIS2RBSzliSWxMcDh1ci1PLXJYcG56dU1YLU5McUE3bENxX2JGdnJHM1hYQnpkcllra2RUeHBhMWpRSHpvQnJIdWhEZTNDQlk1VXh0N2lVa2tXRXY4MHNUcXBCTDFOTXg2a1BjZmhB?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-06T11:18:21+09:00",
-      "isNew": false,
-      "tags": [
-        "生成AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "3282b94b160f",
-      "type": "news",
-      "title": "京セラ 防災DX推進へ「避難所受付システム」を開発 足立区の実証実験で有効性を確認 - 電波タイムズ",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03NDZud1lSSld0N2NCYzh6dmQtTFE3TmpQZVp0ME5mS2J0ZTVqUnBXcDRvN19kblVRcWFFamFkNlk5anl5TzJ5RnptcUJDcWY5eHJRS0dYc1FtV1gtU0ZVcm0yTFB4UQ?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-06T08:38:46+09:00",
-      "isNew": false,
-      "tags": [
-        "DX"
-      ],
-      "place": null
-    },
-    {
-      "id": "1f9356da94f0",
-      "type": "news",
-      "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
-      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-06T07:42:25+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "5a007120ba28",
-      "type": "news",
-      "title": "関西大学 社会人向けオンラインリカレント講座を開講 DX・生成AIから企業リスクまで実践的な学びを提供 - 大学ジャーナルオンライン",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XUENUNldjUk5JMVRqa2Q4WVpRM2xjSmpZQkNhQmRHN2FjaVBQd214ZDc4dGc5U1g4Mi1NZUJnZlNvekhaaGFB?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-06T07:05:33+09:00",
-      "isNew": true,
-      "tags": [
-        "生成AI",
-        "DX"
-      ],
-      "place": null
-    },
-    {
-      "id": "70f23030fa9b",
-      "type": "event",
-      "title": "フラーがNIIGATA AI EXPO 2026に出展へ 取り組み事例や実績を紹介 - Dellows News",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9JbUxjRmFyZWlvRVJ4bzhySmRrck84X1I2SDhsYTdLOHVjMmRzcEh2X2p0U2g2UV9BVVJSUmdRRk01NjVwNnc?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-06T04:16:42+09:00",
-      "isNew": true,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "dcc76113ccea",
-      "type": "news",
-      "title": "備後地域中小ＤＸ化支援へ先端技術紹介 福山で「デジタルラボＥＸＰＯ」 - 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjaFBxb3N6WVdMbTBnTDhVQzNDR1dHN2x2bXJQUUxuTDRieFJCekJzOEFVM0RDVGVGMm9oQTd1OEJlbG5DdnhCNS0temxwVURPYU9acm5qcHQ3emZWakYyYVVjYnppVktwVmEyc0UxTW0?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-06T00:03:21+09:00",
-      "isNew": true,
-      "tags": [],
-      "place": null
-    },
-    {
-      "id": "b543e221eda0",
-      "type": "news",
-      "title": "12月定例県議会の一般質問6日目 DX推進議員連盟の勉強会で生成AIの活用を質問｜かとう裕太 - 香取市議会議員 かとう裕太 公式サイト",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBuRlE1TG1PdVZybVA5M3FEM2sxeFh6dEdzU0RvS0pQZk44UWJuU1V2amZMalpONHBHRTU1REdidVNrWk0?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-05T17:29:17+09:00",
-      "isNew": false,
-      "tags": [
-        "生成AI",
-        "DX"
-      ],
-      "place": null
-    },
-    {
-      "id": "543624ce6b0a",
-      "type": "news",
-      "title": "【AIエージェント時代】日本企業とエンジニアのこれから - ThinkIT",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mTnhxS1FGSHc2OEhDNmhiTzR3TjVHTWo5QmlDTnM2Q2RPUEhJOFZnbFR4MXVuSkpMbFNlUlBsY0k5MG9KTlJaSVV0RQ?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-05T16:05:11+09:00",
-      "isNew": true,
-      "tags": [
-        "AI",
-        "エージェント"
-      ],
-      "place": null
-    },
-    {
-      "id": "3d765c69c2ea",
-      "type": "news",
-      "title": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-05T08:00:00+09:00",
-      "isNew": false,
-      "tags": [],
-      "place": null
-    },
-    {
-      "id": "0c7729417815",
-      "type": "news",
-      "title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-05T07:00:00+09:00",
-      "isNew": false,
-      "tags": [
-        "Claude"
-      ],
-      "place": null
-    },
-    {
-      "id": "d4237f12e1b0",
-      "type": "event",
-      "title": "「サイバー・セキュリティセミナー」を開催いたします！ - 北海道のホームページ",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43b1YydThlb1U5cGlXNk5KMkU5WGY4cWdvUHBrTHVRbXV2a1B3TWxvTHdocHIxSXNyeXRaZ0Vxc2c3ajFTakU3Uml2VnhiVjBVa01TcThsU3Y0VWxDOWFr?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T19:18:46+09:00",
-      "isNew": false,
-      "tags": [],
-      "place": null
-    },
-    {
-      "id": "edbb4f23deff",
-      "type": "event",
-      "title": "ＡＩ時代のサイバーセキュリティ対策セミナー 和歌山市で開催／和歌山 - au Webポータル",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vNWtvSEZHT3IyaDNwWVlXRkxadUNSa2hxaXJXQkdhczRLbDNtVEZNQ3g5VkR4RXl4NHhUZGtYcGZxV3Z2NmhLZlEwSmluMWZEQV9LY0Q1S3RTMm01eFJlbW1wUEhncjNkZkVaSXNB?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T18:32:14+09:00",
-      "isNew": false,
-      "tags": [],
-      "place": null
-    },
-    {
-      "id": "128bf8b8b2c8",
-      "type": "event",
-      "title": "Japan Drone 2027および次世代エアモビリティEXPO 2027、規模を3ホールに拡大し3 つの専門ゾーンを新設 - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tS1A1Vk8tNWFiMmFoajRKZE9ENVVoMWx3aGZTenJFa241aW1xeElESmJTYncxdWNCNlpWWVlhOFBUeVF6U2xiQmJrbmFRdHNJ?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T18:25:00+09:00",
-      "isNew": true,
-      "tags": [],
-      "place": null
-    },
-    {
-      "id": "da5302c1ec41",
-      "type": "event",
-      "title": "AIは、覚えていないブランドを検索しない――広報PR担当者向け無料オンラインセミナー「AI時代の広報PR戦略-戦略・スキーム編-」を12月18日に開催 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TamwzWkx6UXlQa1NFUC1UdFYwU0JPeEVQcVp0STA2VWNRdzZNRDdwaU9GNGN1MmtFY1g2LVdSbHdHR2VqT1VaNHVvUnNhYy1nWFByWVZMWVFJWUxDakVqY0ZjN0pHU1FsQmc?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T18:04:54+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null,
-      "eventDate": "12月18日"
-    },
-    {
-      "id": "4a7c9c9aa141",
-      "type": "news",
-      "title": "AirTrunk、日本に約3兆円を投資--AI需要拡大でデータセンター容量900MW増強へ",
-      "url": "https://japan.zdnet.com/article/35255865/",
-      "source": "ZDNet Japan",
-      "publishedAt": "2026-12-04T17:52:00+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "506a40bf537b",
-      "type": "event",
-      "title": "全国女将サミット2026開く「AIに選ばれる宿」学ぶ場に（ホスピタリティテックEXPOで） - 株式会社旅行新聞新社",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ObE1hXzZsenY5eERnV09BYXZoYUEwNDVfUGJOTGU0X3I0bTFZRHJPTnR6MU1lTTcyQVlCY01RY2NodEx0aU9SOFFjd1FiUQ?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T17:51:53+09:00",
-      "isNew": true,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "dd34a39f2a8b",
-      "type": "news",
-      "title": "生成AIに月12万円課金して年収2000万円…大手IT企業を1年未満で退社→タイで“ホテル暮らし”の25歳女性経営者が、AIに仕事を丸投げする理由（文春オンライン） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uclhUUWgyLVZuNzZPNW1qeEMxNXpLQUN6dTljbkJ6RmFCOG5ZT3Y5RDVyZzBCTHJDNDhuNk5ibUtROGZlVmd6OGVKVmd3T2N0X0NtRzJrZE4tVXdxc2FxakJBWXIxUDhoVXdFX2lya0d3Y1ZseUFnUHBNandTVEE?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T17:30:37+09:00",
-      "isNew": false,
-      "tags": [
-        "生成AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "1c78a3ccb644",
-      "type": "event",
-      "title": "岡山のAI展示会「坂の上のクラウドフェア2026」で登壇。AIスタジオジャパンがオープニング映像をAIで制作。動画生成AIを語る。TapNowパートナーとして特別特典をご用意。 - 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NZTRvZUh6dlR0UUVtTUV2SDhWXzdGYVdfOHRUaDVBN2FNdWNlaXNpa2FKaFZ4dm8tLWI2YWwxRU1XZ3ZGMl8wUUtVc2lYaU04SUxTSWozQVo4WTY2YVFSdFNyc3VkNlUxZlRpRmZWaw?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T17:00:00+09:00",
-      "isNew": true,
-      "tags": [
-        "生成AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "fed469dcb3ea",
-      "type": "event",
-      "title": "中小企業のＡＩ定着へセミナー開催 岡山県と商工会連合会、活用法を実演 - 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92UkJYbGlIcmZ6b1lIdlAtVFRuNVpSWW5uVy14bWNZdFlqV1k1UVJlSGJHNHRxSVlFQXJUOG9lbjFlTlRrcWlXalVubkpvTFhBSXc?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T17:00:00+09:00",
-      "isNew": true,
-      "tags": [],
-      "place": null
-    },
-    {
-      "id": "3bd09894154c",
-      "type": "news",
-      "title": "【台湾医療科技展2026】鴻海が描く次世代医療の「5層構造」 名医の経験をAIに、 川崎重工とロボット開発も - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DRkxsdlRuelZObzBaUHI4elBxTFdQRzVZY2x0NlVQZU5GYTVkTXhhbFlfRWUxREluZUdlX2JYOFkyaEpVSU9qcWZDOExRSnRT?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T16:55:00+09:00",
-      "isNew": true,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "02449e11227a",
-      "type": "event",
-      "title": "Devmento、AI時代の個人ゲーム開発セミナー開催 「Slotbound」開発者が登壇 - 디지털투데이",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQWlreHVpZTRHblJYaGt5VXV0QzA4OHhEc1pCQk0zSVlmN05VWmk2d2JFZFVmSVBEbGpTcTdHZExtYl91NTlkcFF4a0FJdkl6TjVYOGFaVVJJR3ppR3Rpd1Z5SHZjbUk2ZndfVEFBZERHYU5iUUg1WUNTXzdXdTctMThaUjc0RXFyelRIc09TNnhRS0x2cTlCM2xXQkM1U0xGWGFzMDA3T1J1NnoxR3B1N01IVW03MXZ5?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T16:49:31+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "9f1ee723c778",
-      "type": "news",
-      "title": "「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-04T16:36:58+09:00",
-      "isNew": false,
-      "tags": [],
-      "place": null
-    },
-    {
-      "id": "e49e16640437",
-      "type": "news",
-      "title": "オービックビジネスコンサルタント、DMG MORI Digital、発注ナビなどが出展。注目の出展企業を紹介 第12弾【イプロスAI-産業World 2026】 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XaC1OVjRWSTJIcTVNQThjd29ueS1kV2JJN1hwZnN3TzdUNnh2QXEyLUctd090WDFkYlpGS3NiZ1BJTWxNeXdPNzBya24yZXJNUURPQkt4MUJ1QWtDRTBkOXF1dnVVTnJDVFE?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T16:10:01+09:00",
-      "isNew": true,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "878be91ce04c",
-      "type": "news",
-      "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-04T16:00:00+09:00",
-      "isNew": false,
-      "tags": [],
-      "place": null
-    },
-    {
-      "id": "748b215f1e87",
-      "type": "news",
-      "title": "【台湾医療科技展2026】スマホで心理療法、AIで転倒検知 実用化へ動き出す台湾の医療技術 - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNWmdpTWluelNxOWhtNC14NEZoQmdKS25NM0cwVExtM1NMZ3lLV3U5QXVKNjFXQ0RQTHdlWjVxZkxtQVlvcWdrSVhWUk1OdmJO?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T16:00:00+09:00",
-      "isNew": true,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "28818eb354e0",
-      "type": "news",
-      "title": "チョイデジ、IT担当者がいない中小企業向けのDX推進プラットフォーム「Choidigi」の先行登録を開始 - 福島民報デジタル",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iak13NUJmWW5iSzAzSUdEcDV2UmM4eDk0a0RvcW1uQVJralRkMGJZTjBRVWE3dlRrMHNYdVZHd19ORTJPM0hFaTBEbWJPZHdCbXdQcmo2dktWWkVfNm9aVWFNNzBVX00?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T15:53:45+09:00",
-      "isNew": true,
-      "tags": [
-        "DX"
-      ],
-      "place": null
-    },
-    {
-      "id": "f2c44f34facc",
-      "type": "news",
-      "title": "チョイデジとsouco／物流業向け「DX推進人材育成プログラム」を提供開始 - 物流ニュースのLNEWS",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OSV9IZ0swV1RQSUI0ZFJialpVa3VOcWxYU3lYb3VOaEl0bnVUamx3OFhHUllqcFoxM0NScGJMQXdPZUp0R1FUREVkRnd6OXpwQnZTMA?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T15:52:04+09:00",
-      "isNew": false,
-      "tags": [
-        "DX"
-      ],
-      "place": null
-    },
-    {
-      "id": "81841ac0b39c",
-      "type": "event",
-      "title": "【12/16・17 有明】DAIJOBU、「Startup JAPAN EXPO 2026【冬】」に2つのブースで出展 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1UHpYczFrVU9LN21YNnVrOGNaM2lSNTZXOFdOSUdKR1Flcm10MnlCcnVDWDFSWkNOWUtWM3pyVUtkSWhXaE9mTlp6bG9TeHhDcG90MnpFeU4tWTZMZ2ZPdlpmZXJYZkxialE?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T15:47:53+09:00",
-      "isNew": true,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "9530f6838b1b",
-      "type": "news",
-      "title": "いすゞ自動車グループ、AI駆動型開発運用基盤を整備--AIエージェントを活用",
-      "url": "https://japan.zdnet.com/article/35255851/",
-      "source": "ZDNet Japan",
-      "publishedAt": "2026-12-04T15:30:00+09:00",
       "isNew": false,
       "tags": [
         "AI",
         "エージェント"
-      ],
-      "place": null
-    },
-    {
-      "id": "ca940294e627",
-      "type": "news",
-      "title": "2027年は「AI訴訟でCEO退任」も　Forresterが警告する3つのリスク",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-04T15:00:00+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "c35dbb6646db",
-      "type": "news",
-      "title": "NEC、「Claude Code」を使ったモダナイゼーションサービスを開始",
-      "url": "https://japan.zdnet.com/article/35255850/",
-      "source": "ZDNet Japan",
-      "publishedAt": "2026-12-04T14:49:00+09:00",
-      "isNew": false,
-      "tags": [
-        "Claude"
-      ],
-      "place": null
-    },
-    {
-      "id": "a29f38de2b06",
-      "type": "news",
-      "title": "東大との次世代AIインフラ連携は全産業に波及--シスコ幹部が重視する「同時並行」の戦略",
-      "url": "https://japan.zdnet.com/article/35255840/",
-      "source": "ZDNet Japan",
-      "publishedAt": "2026-12-04T14:21:00+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "7a087d513cae",
-      "type": "news",
-      "title": "Dataiku、AlteryxやSASの環境を移行する「Migrate＋」をリリース",
-      "url": "https://japan.zdnet.com/article/35255846/",
-      "source": "ZDNet Japan",
-      "publishedAt": "2026-12-04T14:17:00+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "9dae5b1be1e4",
-      "type": "news",
-      "title": "AWSとOpenAIが協力してFDEを展開へ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-04T14:08:28+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "22c3516f76c6",
-      "type": "event",
-      "title": "2026年12月22日（火）ウェビナー開催のお知らせ「AI時代のパートナー選び、その基準とは？〜実案件から紐解く、信頼されるAIコンテンツ制作の進め方〜 」 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOOUJlZE1HN21DbDVfR09FUFMzZ1hUWmZld2FZQXRvX1RFb1hSUTE0c1R6YUZtb3NfeURibVE5TUdtSnhHTnZIbVFyZEN3QWdyUFhkZGhBbnhBRU9tTVNJX2sxREpnZVVPVXc?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T13:51:33+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null,
-      "eventDate": "2026年12月22日"
-    },
-    {
-      "id": "b8e96b092294",
-      "type": "news",
-      "title": "始動した「約3兆円」の新データセンター計画　“政府戦略”に基づき展開、建設地は？",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-04T13:30:00+09:00",
-      "isNew": false,
-      "tags": [],
-      "place": null
-    },
-    {
-      "id": "c8d2050f1540",
-      "type": "news",
-      "title": "Ｄガレージはしっかり、アミューズメント施設のＤＸ推進で協業 - 株探",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hbXNJZ1BNNll1bmM4aTl0V1Bid1ltc0RkNXJNUF9jYmpQRDFQSldXLWZsaTZhZWpWZEZiMy13S1Fkb3BQNlM4Qm9Wc3F5bl9VRkZLbzJiRzc1clZSMHdYVg?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T13:18:00+09:00",
-      "isNew": false,
-      "tags": [],
-      "place": null
-    },
-    {
-      "id": "ab7c396d3067",
-      "type": "news",
-      "title": "AIにも\"性格\"がある　使って分かった任せ方のヒント",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news066.html",
-      "source": "ITmedia エンタープライズ",
-      "publishedAt": "2026-12-04T13:00:00+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "d795ccb52de1",
-      "type": "news",
-      "title": "富士通、LLMを最大10倍高速化する新技術--業務利用で実証へ",
-      "url": "https://japan.zdnet.com/article/35255838/",
-      "source": "ZDNet Japan",
-      "publishedAt": "2026-12-04T12:55:00+09:00",
-      "isNew": false,
-      "tags": [
-        "LLM"
-      ],
-      "place": null
-    },
-    {
-      "id": "808a56d61204",
-      "type": "news",
-      "title": "富士通が「フルスクラッチ国産モデル」を開発　性能は「Gemma 4 26B A4Bと同等以上」",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-04T12:49:26+09:00",
-      "isNew": false,
-      "tags": [],
-      "place": null
-    },
-    {
-      "id": "f6e49d70f830",
-      "type": "event",
-      "title": "医療機器・製薬業界のAI活用とDXの最前線 ― 12月16日開催セミナーの講演内容を公開 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53dGNqWWxhbVJra1NrZDEyMnY5UWRUMElxUTl2eTg3QUZYR2JlNmwxZEhEU1RLdWRNbUozVlhpbjQ3bTc4RndIeVlyZVFGZk5aNXZMRXdSZkVKcEdPLXJZNVpSSUhHN1ZTVkE?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T12:32:44+09:00",
-      "isNew": true,
-      "tags": [
-        "AI",
-        "DX"
-      ],
-      "place": null,
-      "eventDate": "12月16日"
-    },
-    {
-      "id": "0e4ce931320b",
-      "type": "event",
-      "title": "「AIに乗り遅れた企業・人材に未来はあるのか」と題して、（株）ICTソリューション・コンサルティング 代表取締役社長／AIアーキテクト 冨永 孝氏によるセミナーを2027年1月8日(金)に開催!! - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wTGhFX2o1MXJfWUhIRXdDRnhtWS0xcE1HS09GaTlOY21VckpjRUE2RjVwdlpLa2hkSE43aG90TFM2MGNZRy1TN0lZX1pSQXlQejdwZnppRTl5d19jcUNMeFp2TzhwWW1fNmc?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T12:00:02+09:00",
-      "isNew": true,
-      "tags": [
-        "AI"
-      ],
-      "place": null,
-      "eventDate": "2027年1月8日"
-    },
-    {
-      "id": "e727d9220fd0",
-      "type": "event",
-      "title": "【WEBセミナー開催のお知らせ】 生成AI時代の『新・集患戦略』と『風評被害対策』～LLMO（AI検索最適化）から電子カルテ連携による評判管理まで～ - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqUDVueDJON3RtaXR2S2xuU0FBQm9EeDhHb1NfLWZoN0RmZENkQmg0a0xKSUlRLXNmWk14SjhKeHJfbXF4VlM3Nk9vblJ5Y2JlcV9FLVhfc1BvaUhIazg3aWZVRHdLRTZ0aUE?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T11:30:09+09:00",
-      "isNew": true,
-      "tags": [
-        "生成AI",
-        "LLM"
-      ],
-      "place": null
-    },
-    {
-      "id": "7a6a290e94c2",
-      "type": "news",
-      "title": "企業「ＤＸ認定」大国の新潟県、さらなる推進へ“お墨付き”アワードを新設！22日まで応募受け付け - 新潟日報",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGSmhUVGdJX3RhYXd4UGVtSjJXQWs5eVlhLWRzWmpaZGRGSXZtcEhmdXBjNFQ5cExsVTBsNUhwRFlfSGN4Z3pEYmdhYkNjd280NVFIMGNiSWFOaFIyY1E?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T11:15:00+09:00",
-      "isNew": true,
-      "tags": [],
-      "place": null
-    },
-    {
-      "id": "fcd82d34bf17",
-      "type": "event",
-      "title": "AI時代、人事は何を変え、何を守るべきか―JT・元ニトリ人事責任者・神戸大学 服部教授らが登壇する人事特化EXPO 1月21日開催【参加無料】 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52X0dpclFScVh3bWh0T3hDTThBc3JsbkJWWHlwRjZUSWh2cTBmWG1VdGJHSmRsbWRZSy00aVdlLXBrajA4c1FXWlJ4ajZBbUkwTEpFamNLSlVYekFEejZIb3JxcXpzMFdrVGc?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T11:12:12+09:00",
-      "isNew": true,
-      "tags": [
-        "AI"
-      ],
-      "place": null,
-      "eventDate": "1月21日"
-    },
-    {
-      "id": "88112ce07c65",
-      "type": "news",
-      "title": "未来の先取り展2026：AI時代の「黒電話」から“神”になれる物語装置まで、ナル先生の教え子たちが生成AIで作った力作の数々 - テクノエッジ TechnoEdge",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5icWFyRDRSaEZ4cEZ5VUpNMUxVemw3S0FCOG9IMUxVVUhfMFQ2enc0NWlIbFNLaUhHdGVOQnJmejNEc08yQU93cnZiNHJPWnBINW5WREF6NE45ZUxQWE55bzRyWENjWTA?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T11:00:03+09:00",
-      "isNew": false,
-      "tags": [
-        "生成AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "e158428f0bd5",
-      "type": "news",
-      "title": "熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-04T11:00:00+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "3fb1ddc2d8e9",
-      "type": "news",
-      "title": "OpenAI、AIのアライメントを測る3つの手法を解説　AIがテストを見抜く問題も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-04T10:47:40+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "f7dd5d6acac3",
-      "type": "news",
-      "title": "AIコンテンツ検出ツール「GPTZero」、「LinkedIn」投稿の42％をAI生成と判定",
-      "url": "https://japan.zdnet.com/article/35255822/",
-      "source": "ZDNet Japan",
-      "publishedAt": "2026-12-04T10:33:00+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "e224c0781b53",
-      "type": "event",
-      "title": "KADOKAWA×LINEヤフー、AI時代の「届く広報PR」を学ぶ無料セミナー開催(LINEヤフー株式会社) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPbkFWTEZQckRDRzZxR0xQRDJ6eEpkcEV4ekEwaGdiY2NFYThxWGhWQVBmRnpZQXlobHRwU0ptTE9HLW5jYWw2RVlmbWJmeU9QUWpwWE8tTlpTU0NEdmg5QU90dkxsOXN0R1BrdXIybmpFbGZSaUljdHJhcFNNbEE?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T10:01:55+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "d799d0d56f83",
-      "type": "event",
-      "title": "株式会社キャリア・マム、「第1回 フィジカルAI 実装戦略展（PHAISE 2026 冬）」へ出展＆セミナー登壇 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LeVFfUXBNTmFLNEtBbWRsSVc1SDQ5d3lYTmlqZ01aRnRIUDd5cC1VUmFSLWlEU3V0SXpNTTlxemNEN1pWbml1NG5nLS1vajFGMUx4cFBMbWx1VDFvNlo0dURGUUF5ZXJIdUE?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T10:00:02+09:00",
-      "isNew": true,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "39f470796511",
-      "type": "event",
-      "title": "「生成AIを“戦略パートナー”にする マッキンゼー流BtoB事業戦略構築」と題して、株式会社エスト 代表取締役 高橋 宏誠氏によるセミナーを2027年1月7日(木)に開催!! | 株式会社 新社会システム総合研究所のプレスリリース - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5feDN2OFRKbFFQUEttYk5vY29vQlE2VVhocEtwQVJzQUh3U0dEVjFfVVVwM0xKSFBlUFp1SlVOVFI2OWo5Z0dPeWxKRE15YkM3a2YwbE1NTGlnRGxtLWcyLUFvWHl1VEFfV3c?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T10:00:02+09:00",
-      "isNew": true,
-      "tags": [
-        "生成AI"
-      ],
-      "place": null,
-      "eventDate": "2027年1月7日"
-    },
-    {
-      "id": "cda9c3a6dbb2",
-      "type": "news",
-      "title": "名工大とQNX、SDV・フィジカルAI時代の組み込み人材育成で連携--RTOS教育をカリキュラム化",
-      "url": "https://japan.zdnet.com/article/35255823/",
-      "source": "ZDNet Japan",
-      "publishedAt": "2026-12-04T09:54:00+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "a0f451ca18c1",
-      "type": "event",
-      "title": "【DX 総合EXPO 2026 冬 大阪】AIで答えが手に入る時代に、なぜ会場に足を運ぶのか。特別講演の予約受付中 - www.tv-tokyo.co.jp",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MT0x6NUE3cmhFbGcxMC1sclFjQWhiemhicV9PNWE3MkZxX00tWTJyNG9XR3ZGeTRaZ09wSmE3SEQ4NWxJdnl4SDBNVVZ1YVpDMDE2ZHMtNzBwdEhGMDlKR3pSSHAtTVBaVmdlcERn?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-04T09:40:46+09:00",
-      "isNew": false,
-      "tags": [
-        "AI",
-        "DX"
-      ],
-      "place": null
-    },
-    {
-      "id": "4c11e58e533e",
-      "type": "news",
-      "title": "OpenAIとSalesforceが提携拡大　ChatGPTから商談更新、AIエージェント「dots」にも対応",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news034.html",
-      "source": "ITmedia エンタープライズ",
-      "publishedAt": "2026-12-04T07:00:00+09:00",
-      "isNew": false,
-      "tags": [
-        "AI",
-        "ChatGPT",
-        "エージェント"
-      ],
-      "place": null
-    },
-    {
-      "id": "bab4d757b88a",
-      "type": "news",
-      "title": "「AI利用率ほぼ100％」はゴールではなかった　DXC Japanが次に「全社員FDE化」を掲げる理由",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news022.html",
-      "source": "ITmedia エンタープライズ",
-      "publishedAt": "2026-12-04T07:00:00+09:00",
-      "isNew": false,
-      "tags": [
-        "AI",
-        "DX"
-      ],
-      "place": null
-    },
-    {
-      "id": "7f2e811bbf08",
-      "type": "news",
-      "title": "Claudeを自社データセンターで稼働、運用はAWS　顧客とAWSが決める「条件」とは",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news037.html",
-      "source": "ITmedia エンタープライズ",
-      "publishedAt": "2026-12-04T07:00:00+09:00",
-      "isNew": false,
-      "tags": [
-        "Claude"
-      ],
-      "place": null
-    },
-    {
-      "id": "08097e08b353",
-      "type": "news",
-      "title": "第9回　AI時代に一番変わらなければならないのは事業部長だ--「小さなCEO」にAIを実装せよ",
-      "url": "https://japan.zdnet.com/article/35255765/",
-      "source": "ZDNet Japan",
-      "publishedAt": "2026-12-04T07:00:00+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "aee3dc674d39",
-      "type": "news",
-      "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
-      "url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
-      "source": "Publickey",
-      "publishedAt": "2026-12-04T00:29:28+09:00",
-      "isNew": false,
-      "tags": [
-        "AI",
-        "ChatGPT",
-        "Claude"
-      ],
-      "place": null
-    },
-    {
-      "id": "2791a2d6334f",
-      "type": "news",
-      "title": "「第7回 ＧＲＥＥＮ×ＥＸＰＯ 2027」の会場清掃業務にDXを活用：時事ドットコム - 時事ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ybzRTX3hULVNXeHpRb2VlOUExcmlfVV9HVzRiSjZvSm9GelpWX0VoSHNZUm05MUhBaTBIV21yMUUwOXg4dkJBY082Zm04M294OXlkT3EzbmhXcXJaOWZGdFkxbnRhZ2lYa1ZV?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-03T18:16:00+09:00",
-      "isNew": true,
-      "tags": [
-        "DX"
-      ],
-      "place": null
-    },
-    {
-      "id": "cc9bed831b38",
-      "type": "event",
-      "title": "【来週開催】製造・建設向けAI/DX展「イプロスAI-産業World 2026」12/9開幕。村田製作所、清水建設、ヤマハ発動機などが登壇、100社超の出展社・50講演超が集結 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BOGcwTk9OSEY4b1N4cEliYktwUWx2anlzSGdjbWdTbTFzd2FuWkNjVmdmR3FicG5EcUhjTlFZRzNMTy1Nb0x5VS1BVTN2SkpNNkRhMDNKeHFkZUo0ZU83X2QwUzY5ckM5a0E?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-03T18:10:02+09:00",
-      "isNew": false,
-      "tags": [
-        "AI",
-        "DX"
-      ],
-      "place": null
-    },
-    {
-      "id": "53e2afd9bad2",
-      "type": "news",
-      "title": "【DX担当者必見】生成AIの重大リスクと対策｜企業が導入すべき4つの柱とは？ - AIsmiley",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGLWdiV2dVVXRvMFl3bWNkWV9ab1lpVndFejFYSWhMR25YTU94N1h4M3Vna1FXdDFsdnR1Rk90WE1iWl82RnhJUTZBRWpSUUpXd3NlMG5tV1EzY2xEckJ5YVF6aXpnU00?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-03T17:49:29+09:00",
-      "isNew": false,
-      "tags": [
-        "生成AI",
-        "DX"
-      ],
-      "place": null
-    },
-    {
-      "id": "abf2da6be687",
-      "type": "event",
-      "title": "守り方は変わらない、変わったのは「優先順位」と「スピード」【AI 時代のセキュリティ ランチタイムセミナー 開催レポート】 - Amazon Web Services (AWS)",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nY3BfRDRiODloWnk2a2QwZi1sVXMxZWx2Rmg4R0dvaWE1ZTBXbTRNRml1RFJESzRMLXRwUU5yQ1BXSXZmMFVJQTZFMlVUdFo1T0JMRVpRdVhOdS1sYjVGX0tBOA?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-03T17:24:16+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "4444f3435c30",
-      "type": "event",
-      "title": "プレスリリース：整骨院・整体院・ピラティス・ジム向け「無料オンラインAIセミナー（60分）」を2027年1月より開催。AIツール選定・情報漏洩対策から「エアトレ×AIデータ分析」まで代表が解説（PR TIMES） - 毎日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxN3RKMDlTN3Fvd3MwMmM1a1huVVlUeGVPUmZ6X1BPbHNhNlV6dzRwVmJPR2VPb25yaDNqYThfTmpBeVhwdEppd2hkRkFiOW1ibWRlM3RIWmpkWGxyVVAzRDZvbldxSHRn?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-03T17:23:08+09:00",
-      "isNew": true,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "eb341bc8bfe0",
-      "type": "event",
-      "title": "リコージャパン、新潟でデジタル技術展示会 AIやサイバー対策体験も - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hWUt4WXFDd19vMEU3OXVHNTBzMWtYOE9uVXczcUtfdGI3OEhPQk5tMEpIdVVIYXZzR281NnRYS3c0bkhaeGxsZ25BMEwydjNSUWRtN3RXXzg5YXJRU0pJNXlQU0UyaGQzY2RKeQ?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-03T17:19:06+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "7156d24678c8",
-      "type": "news",
-      "title": "ソフトバンクロボティクス フィジカルAI展示エリアに清掃・警備・配膳・調理・物流など5領域のロボットを出展「SEMICON Japan 2026」 - ロボスタ",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rUmVZQlNJRWxZeGNCdUg1ekpZMWtvSS0wNTlBX01pN3hvZkhfTlBWa2o1VlJ6RmpFNjRzRnF5LURiWGszUnFyWGRHbWdhakd4ekxGWTlhWEctRXloN3hWU1dNU1U?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-03T17:00:03+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "13c10034b2b7",
-      "type": "news",
-      "title": "法人向け生成AIサービスの選び方｜失敗しない比較軸とタイプ別おすすめ15選 - 株式会社エクサウィザーズ",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZW9zVDBDLVRpM3E0NEQ2WkQ2eVlaYzFUbjM0TUdhaXhDdEpYOWFsbUNFS1FudVJVRXp3SVlTTWxJTmhneTdySHBnOFRMRGkxSElJNzJNNW01V01PR0tUa3NQWXNLT2VYbUNSWXNKN2kzVDA?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-03T17:00:00+09:00",
-      "isNew": true,
-      "tags": [
-        "生成AI"
-      ],
-      "place": null
-    },
-    {
-      "id": "15b283e75a28",
-      "type": "news",
-      "title": "顧客数は年初の約4倍　世界で急伸する法務AI「Legora」は日本市場をどう開拓するのか",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news038.html",
-      "source": "ITmedia エンタープライズ",
-      "publishedAt": "2026-12-03T15:00:00+09:00",
-      "isNew": false,
-      "tags": [
-        "AI"
       ],
       "place": null
     }
